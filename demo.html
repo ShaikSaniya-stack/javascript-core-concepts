@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Listeners in JavaScript</title>
+</head>
+<body>
+    <h1>Event Listeners in JavaScript</h1>
+    <button id="ClickMe">Click Me</button>
+    <button id="hoverMe">Hover Me</button>
+
+    <script>
+        document.GetElementById("clickMe").addEventListener("click",function(){
+            alert("Button Clicked!");
+        });
+
+        document.getElementById("hoverMe").addEventListener("mouseover",function(){
+           this.style.backgroundColor="yellow";
+        });
+
+        document.getElementById("hoverMe").addEventListener("mouseout",function(){
+           this.style.backgroundColor="Blue";
+        });
+
+    </script>
+
+
+    
+</body>
+</html>
